@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخطة التسويقية الشاملة لمتجر حنطة الفوارة - Shera3 Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --turquoise: #40E0D0;
+            --sea-blue: #006994;
+            --dark-deep: #011627;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #004d4d 0%, #001a33 100%);
+            color: #E0E1DD;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-5px);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(64, 224, 208, 0.4); }
+            50% { box-shadow: 0 0 25px rgba(64, 224, 208, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(64, 224, 208, 0.4); }
+        }
+        @keyframes square-pulse {
+            0% { transform: scale(1); border-color: var(--turquoise); }
+            50% { transform: scale(1.05); border-color: #fff; }
+            100% { transform: scale(1); border-color: var(--turquoise); }
+        }
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 70px;
+            height: 70px;
+            z-index: 1000;
+            cursor: pointer;
+            animation: float 4s ease-in-out infinite, glow 3s infinite;
+            border-radius: 12px;
+            border: 2px solid var(--turquoise);
+            overflow: hidden;
+            background: #000;
+        }
+        .logo-square {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 12px;
+            animation: square-pulse 4s ease-in-out infinite;
+            border: 3px solid var(--turquoise);
+        }
+        .contact-btn {
+            background: #25D366;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        .contact-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+        .section-title {
+            color: var(--turquoise);
+            border-right: 4px solid #FF9F1C;
+            padding-right: 15px;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+        .list-item::before {
+            content: "•";
+            color: var(--turquoise);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-right: -1em;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #001a33;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--turquoise);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="antialiased pb-10">
+
+    <!-- 
+        Narrative Plan Summary:
+        1. Brand Identity: Floating watermark and top logo for Shera3 Agency. Updated to Hintah Al-Fawwarah.
+        2. Executive Intro: Comprehensive marketing strategy for seasonal clearing.
+        3. Strategic Pillars: ROI focused objectives.
+        4. Operational Detail: Full text inclusion for SEO, Social Media, and Ads.
+        5. Conclusion & CTA: Direct contact for the agency.
+        
+        CONFIRMATION: NEITHER Mermaid JS NOR SVG were used in the output.
+    -->
+
+    <a href="https://shera3agency.com/" target="_blank" class="watermark" title="زيارة وكالة شراع">
+        <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Watermark" class="w-full h-full object-cover">
+    </a>
+
+    <header class="py-12 px-6 text-center">
+        <div class="flex justify-center mb-6">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo" class="logo-square shadow-2xl">
+        </div>
+        <h1 class="text-3xl md:text-5xl font-extrabold mb-4">الخطة التسويقية الشاملة لمتجر <span class="text-[#40E0D0]">حنطة الفوارة</span></h1>
+        <p class="text-lg text-gray-300 font-semibold mb-2">مقدمة من شركة شراع للتسويق الرقمي</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- أولًا: المقدمة التنفيذية -->
+        <section class="glass-card p-8 md:p-10 border-r-4 border-[#40E0D0]">
+            <h2 class="text-2xl font-bold section-title">أولًا: المقدمة التنفيذية</h2>
+            <p class="text-gray-200 leading-relaxed text-lg">
+                في ظل الطبيعة الموسمية لمنتجات متجر <span class="text-[#40E0D0] font-bold">حنطة الفوارة</span>، تهدف هذه الخطة إلى تحقيق تصريف كامل للمخزون خلال الفترة المتبقية من الموسم، من خلال استراتيجية متكاملة تعتمد على تحسين الظهور في محركات البحث (SEO)، إدارة وتفعيل منصات التواصل الاجتماعي، تنفيذ حملات إعلانية مدفوعة مركزة على التحويل، وبناء عروض بيع قوية ومحفزة للشراء. وذلك لضمان تحقيق أعلى معدل مبيعات ممكن خلال فترة زمنية قصيرة، مع تعزيز ثقة العملاء في العلامة التجارية.
+            </p>
+        </section>
+
+        <!-- ثانيًا: الأهداف الاستراتيجية -->
+        <section>
+            <h2 class="text-2xl font-bold section-title">🎯 ثانيًا: الأهداف الاستراتيجية</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-4">📦</span>
+                    <p class="font-bold">تصريف كامل المخزون خلال الموسم الحالي</p>
+                </div>
+                <div class="glass-card p-6 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-4">💰</span>
+                    <p class="font-bold">تحقيق أعلى معدل تحويل من الزيارات إلى مبيعات</p>
+                </div>
+                <div class="glass-card p-6 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-4">🗂️</span>
+                    <p class="font-bold">بناء قاعدة عملاء قابلة لإعادة الاستهداف</p>
+                </div>
+                <div class="glass-card p-6 flex flex-col items-center text-center">
+                    <span class="text-3xl mb-4">🛡️</span>
+                    <p class="font-bold">رفع الوعي بالمنتج كمصدر صحي وأصيل</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ثالثًا: استراتيجية تحسين محركات البحث -->
+        <section class="glass-card p-8">
+            <h2 class="text-2xl font-bold section-title">🔍 ثالثًا: استراتيجية تحسين محركات البحث (SEO)</h2>
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">1️⃣ تحسين الصفحات الأساسية (On-Page SEO)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-black/20 p-4 rounded-xl">
+                            <h4 class="font-bold mb-2 text-[#40E0D0]">✔️ تحسين صفحة المنتج عبر:</h4>
+                            <ul class="text-gray-300 space-y-2 pr-4">
+                                <li class="list-item">كتابة وصف احترافي غني بالكلمات المفتاحية</li>
+                                <li class="list-item">إبراز الفوائد الصحية والغذائية لمنتجات حنطة الفوارة</li>
+                                <li class="list-item">إضافة استخدامات متعددة للمنتج</li>
+                            </ul>
+                        </div>
+                        <div class="bg-black/20 p-4 rounded-xl">
+                            <h4 class="font-bold mb-2 text-[#40E0D0]">✔️ تحسين عناصر الصفحة:</h4>
+                            <ul class="text-gray-300 space-y-2 pr-4">
+                                <li class="list-item">العناوين (H1 – H2 – H3)</li>
+                                <li class="list-item">Meta title & description</li>
+                                <li class="list-item">تحسين الصور وبدائل النص</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">2️⃣ استهداف الكلمات المفتاحية</h3>
+                        <div class="space-y-4">
+                            <p><span class="text-[#40E0D0] font-bold">كلمات رئيسية:</span> قمح بلدي، حنطة الفوارة عضوية، قمح صحي، قمح للخبز</p>
+                            <p><span class="text-[#40E0D0] font-bold">كلمات شرائية:</span> شراء قمح، قمح للخبز المنزلي، أفضل قمح صحي</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-[#FF9F1C] mb-4">3️⃣ محتوى داعم للسيو</h3>
+                        <p class="text-gray-300">نشر محتوى أسبوعي يشمل مقالات عن فوائد القمح البلدي، وصفات خبز باستخدام حنطة الفوارة، ومقارنات بين القمح البلدي والصناعي بهدف جذب زيارات مستمرة تدعم المبيعات.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- رابعًا: استراتيجية السوشيال ميديا -->
+        <section class="glass-card p-8">
+            <h2 class="text-2xl font-bold section-title">📱 رابعًا: استراتيجية السوشيال ميديا</h2>
+            <p class="mb-6"><span class="font-bold text-[#40E0D0]">المنصات المستهدفة:</span> Instagram, TikTok, Snapchat</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="border border-white/10 p-5 rounded-2xl bg-white/5">
+                    <h4 class="font-bold text-[#FF9F1C] mb-3">1️⃣ محتوى بيعي مباشر</h4>
+                    <p class="text-sm text-gray-400">عرض المنتج، توضيح جودة حنطة الفوارة، وعروض محدودة.</p>
+                </div>
+                <div class="border border-white/10 p-5 rounded-2xl bg-white/5">
+                    <h4 class="font-bold text-[#FF9F1C] mb-3">2️⃣ محتوى تعليمي</h4>
+                    <p class="text-sm text-gray-400">فوائد الحنطة، وصفات، وطرق الاستخدام.</p>
+                </div>
+                <div class="border border-white/10 p-5 rounded-2xl bg-white/5">
+                    <h4 class="font-bold text-[#FF9F1C] mb-3">3️⃣ محتوى اجتماعي</h4>
+                    <p class="text-sm text-gray-400">آراء العملاء، فيديوهات من أرض المزرعة، وكواليس العمل.</p>
+                </div>
+            </div>
+
+            <div class="p-6 bg-[#40E0D0]/10 rounded-2xl border border-[#40E0D0]/30">
+                <h4 class="font-bold mb-4">🎬 نوع المحتوى المعتمد:</h4>
+                <div class="flex flex-wrap gap-4 text-sm">
+                    <span class="px-4 py-2 bg-white/10 rounded-full">✔️ Reels قصيرة</span>
+                    <span class="px-4 py-2 bg-white/10 rounded-full">✔️ فيديوهات وصفات</span>
+                    <span class="px-4 py-2 bg-white/10 rounded-full">✔️ صور احترافية</span>
+                    <span class="px-4 py-2 bg-white/10 rounded-full">✔️ Stories يومية</span>
+                </div>
+                <p class="mt-4 text-[#40E0D0] font-bold">الهدف: رفع الثقة + تحفيز القرار الشرائي لمنتجاتنا.</p>
+            </div>
+        </section>
+
+        <!-- خامسًا: استراتيجية الحملات الإعلانية -->
+        <section class="glass-card p-8">
+            <h2 class="text-2xl font-bold section-title">📢 خامسًا: استراتيجية الحملات الإعلانية</h2>
+            <div class="space-y-6">
+                <div>
+                    <h3 class="font-bold text-[#FF9F1C] mb-2">1️⃣ الحملات الأساسية (Conversion)</h3>
+                    <p class="text-gray-300">استهداف المهتمين بالصحة، الأكل الصحي، وعشاق الخبز المنزلي باستخدام الفيديوهات القصيرة، صور حنطة الفوارة، وشهادات العملاء.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#FF9F1C] mb-2">2️⃣ حملات إعادة الاستهداف</h3>
+                    <p class="text-gray-300">استهداف زوار الموقع، من أضافوا للسلة، ومن شاهدوا الفيديوهات بهدف زيادة معدل الإغلاق.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#FF9F1C] mb-2">3️⃣ حملات تصريف المخزون</h3>
+                    <p class="text-gray-300">تنفيذ عروض محدودة الوقت، باقات خاصة، وتحفيز بشراء كميات كبيرة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- سادسًا: استراتيجية البيع وتصريف المخزون -->
+        <section class="glass-card p-8 bg-[#006994]/20 border border-[#40E0D0]/20">
+            <h2 class="text-2xl font-bold section-title">🧠 سادسًا: استراتيجية البيع وتصريف المخزون</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-bold text-[#40E0D0] mb-3">1️⃣ Bundles ذكية</h4>
+                    <p class="text-gray-400 text-sm">باقة الخبز المنزلي وباقة الأسرة الاقتصادية.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-[#40E0D0] mb-3">2️⃣ عروض موسمية</h4>
+                    <p class="text-gray-400 text-sm">خصومات تصاعدية حسب الكمية وشحن مجاني للكميات الأكبر من حنطة الفوارة.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-[#40E0D0] mb-3">3️⃣ تحفيز القرار</h4>
+                    <p class="text-gray-400 text-sm">استخدام عد تنازلي، إبراز محدودية الكمية، ورسائل الاستعجال.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- سابعًا: آلية القياس والمتابعة -->
+        <section class="glass-card p-8">
+            <h2 class="text-2xl font-bold section-title">📊 سابعًا: آلية القياس والمتابعة</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center mb-8">
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <p class="text-xs text-gray-400 mb-1">المعيار</p>
+                    <p class="font-bold text-[#40E0D0]">معدل التحويل</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <p class="text-xs text-gray-400 mb-1">المعيار</p>
+                    <p class="font-bold text-[#40E0D0]">تكلفة الاكتساب</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <p class="text-xs text-gray-400 mb-1">المعيار</p>
+                    <p class="font-bold text-[#40E0D0]">حجم المبيعات</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <p class="text-xs text-gray-400 mb-1">المعيار</p>
+                    <p class="font-bold text-[#40E0D0]">تخلي السلة</p>
+                </div>
+            </div>
+            <p class="text-gray-300">سيتم تقديم تقارير دورية تتضمن تحليل أداء متجر حنطة الفوارة، التوصيات، والتحسينات المستمرة لضمان تحقيق النتائج.</p>
+        </section>
+
+        <!-- الخلاصة التنفيذية -->
+        <section class="glass-card p-10 text-center bg-white/10 border-2 border-[#40E0D0]">
+            <h2 class="text-2xl font-bold mb-6 text-[#FF9F1C]">✅ الخلاصة التنفيذية</h2>
+            <p class="text-lg leading-relaxed max-w-4xl mx-auto">
+                تعتمد هذه الخطة على الدمج بين الأداء السريع للحملات الإعلانية، والبناء المستدام من خلال السيو والمحتوى، بهدف تحقيق تصريف كامل للمخزون خلال الموسم، مع تعزيز الحضور الرقمي لعلامة <span class="text-[#40E0D0] font-bold">حنطة الفوارة</span>.
+            </p>
+            <div class="mt-10">
+                <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" class="contact-btn">
+                    <span>تواصل مع شراع الآن</span>
+                    <span class="text-xl">💬</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 py-12 px-6 glass-card rounded-none border-x-0 border-b-0 text-center relative overflow-hidden">
+        <div class="flex justify-center mb-6">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo Bottom" class="logo-square h-24 w-24">
+        </div>
+        <p class="text-gray-300 font-bold mb-4">جميع الحقوق محفوظة لدى <span class="text-[#40E0D0]">shera3 agency</span></p>
+        <div class="text-xs text-gray-500 uppercase tracking-widest">Digital Excellence & Marketing Strategy 2024</div>
+    </footer>
+
+</body>
+</html>
